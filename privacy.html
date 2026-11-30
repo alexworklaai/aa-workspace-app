@@ -1,12 +1,17 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><title>AA Workspace MCP — Privacy Policy</title>
 <meta name="viewport" content="width=device-width, initial-scale=1"></head><body>
 <h1>Privacy Policy — AA Workspace MCP</h1>
-<p>Effective: November 29, 2026.</p>
+<p>Effective: November 29, 2026. Last updated: November 30, 2026 (editing access for AA's agent account).</p>
 <p>AA Workspace MCP ("the app") is operated by Alex &amp; Alex Electrician ("AA") for its own internal use. Only Google accounts owned by AA are connected to it.</p>
 <h2>Data the app accesses</h2>
-<p>With the account owner's consent, the app requests the Google scope <code>https://www.googleapis.com/auth/drive.readonly</code>. It can search and read files in that account's Google Drive, Docs and Sheets. It cannot create, change, share or delete files.</p>
+<p>With the account owner's consent, the app requests one Google scope per connected account:</p>
+<ul>
+<li>AA's business account: <code>https://www.googleapis.com/auth/drive.readonly</code>. The app can search and read files in that account's Google Drive, Docs and Sheets. It cannot create, change, share or delete files.</li>
+<li>AA's agent account: <code>https://www.googleapis.com/auth/drive</code>. Besides searching and reading, the app can create and copy files; rename, move, star, describe or lock them; edit Google Docs and Google Sheets (text, cell values, formulas, rows, columns and sheets); and move files to the trash.</li>
+</ul>
+<p>The app has no function for adding people to a file's access list or changing their roles, and it cannot permanently delete files.</p>
 <h2>How the data is used</h2>
-<p>File contents are read only to perform tasks that AA itself requests, such as finding a document or reading a spreadsheet for AA's business operations. AA's AI assistants may process the content solely to perform those tasks. The data is not sold, not used for advertising, not shared with third parties except service providers acting on AA's behalf, and not used to train generalized AI or machine learning models.</p>
+<p>Files are read or changed only to perform tasks that AA itself requests, such as finding a document, reading a spreadsheet or updating a spreadsheet for AA's business operations. AA's AI assistants may process the content solely to perform those tasks. The data is not sold, not used for advertising, not shared with third parties except service providers acting on AA's behalf, and not used to train generalized AI or machine learning models.</p>
 <p>AA's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 <h2>Storage and security</h2>
 <p>OAuth tokens are stored in Google Cloud Secret Manager and held in memory by an AA-operated server. File contents are not stored by the app beyond what a requested task needs. Access is logged.</p>
